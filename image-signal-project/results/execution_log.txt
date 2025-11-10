@@ -1,0 +1,1 @@
+Note: automated helper failed to run in this environment; outputs placeholders created.\nHelper error: Command '['/usr/local/bin/python3', '/mnt/data/image-signal-project/scripts/create_sample_and_process.py']' returned non-zero exit status 1.\n
